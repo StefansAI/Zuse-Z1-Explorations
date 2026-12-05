@@ -32,7 +32,7 @@ This repository provides 3D-printable, FreeCAD-designed mechanical models of two
 
 ## Short introduction
 
-I have always been fascinated by the [Z1](https://en.wikipedia.org/wiki/Z1_(computer)), the mechanical computer built by [Konrad Zuse](https://en.wikipedia.org/wiki/Konrad_Zuse) and often called the first freely programmable computer. Standing in front of it at the German Museum of Technology in Berlin, it is hard not to be amazed by the ingenuity behind it: thousands of mechanical parts, gears and metal plates work together to perform calculations. An electric motor drives it, but the computing itself is purely mechanical, without a single electronic component.
+I have always been fascinated by the [Z1](https://en.wikipedia.org/wiki/Z1_(computer)), the mechanical computer built by [Konrad Zuse](https://en.wikipedia.org/wiki/Konrad_Zuse), the first freely programmable computer. Standing in front of it at the German Museum of Technology in Berlin, it is hard not to be amazed by the ingenuity behind it: thousands of mechanical parts, gears and metal plates work together to perform calculations. An electric motor drives it, but the computing itself is purely mechanical, without a single electronic component.
 
 Its architecture is just as remarkable. The Z1 used a 22-bit binary floating-point format with a 1-bit sign, a 7-bit exponent and a 14-bit mantissa. It could therefore represent a wide range of values with a purely mechanical mechanism, an approach that is still fundamental to modern computing.
 
