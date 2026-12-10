@@ -29,6 +29,7 @@ This repository provides 3D-printable, FreeCAD-designed mechanical models of two
   - [Following the event chains](#following-the-event-chains)
   - [Simulating the assembly in FreeCAD](#simulating-the-adder-in-freecad)
   - [Design iterations and tolerances](#design-iterations-and-tolerances)
+  - [Final Printed Assembly](#final-printed-assembly)
 
 ## Short introduction
 
@@ -266,6 +267,13 @@ Here is a fast version of the assembly. A full version can be found under assets
 
 
 
-## TODO
+### Final Printed Assembly
 
-- Print the latest parts and take pictures and videos.
+All parts had been printed out and the adder has been assembled in the order shown above. However, despite making the setup as compact as possible, waxing all parts with paraffin, and adding dry lubricant PTFE powder to the pin pockets, there is still too much friction to make it work properly.<br>
+For instance the clock pins left and right of AP bend a bit when any A-input bit is set. This prevents the full movement of AP. Similarly input_B_II-IV does not move the full range. Manually pushing the parts to the end or pulling back at the end of the clock phases helps a bit. Still, the outputs are not moving a lot and also needed manual help.<br>
+It looks like a well oiled fully metal setup would work much better. This makes me even more respect Konrad Zuse's work, who built the original huge Z1 at his home, manually cutting and filing all tens of thousands of parts out of sheet metal.<br>
+<p align="center">
+  <img src="docs/assets/adder/adder_print_assy.jpg" alt="Adder assembly" />
+</p>
+<br>
+
