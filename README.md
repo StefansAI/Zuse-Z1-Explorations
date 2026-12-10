@@ -218,7 +218,7 @@ Zuse could have built a simple adder that processes one bit per clock, which wou
 
 In an electronic adder made of logic gates, each gate has a propagation delay, and the clock period just has to be long enough for the longest path. That path is the carry: each carry from a lower bit can influence the next bit, which can then produce a carry for the one after it, and so on.
 
-The mechanical adder has no such chain of gate delays. All logic has to be evaluated within the available clock phases. The paper [Architecture and Simulation of the Z1 Computer](https://zuse-z1.zib.de/) gives a hint on how this works (page 15):
+The mechanical adder has no such chain of gate delays. All logic has to be evaluated within the available clock phases. The paper [Architecture and Simulation of the Z1 Computer](https://arxiv.org/pdf/1406.1886v3) gives a hint on how this works (page 15):
 
 <p align="center">
   <img src="docs/assets/adder/anticipating_carry.png" alt="Anticipating carry" />
@@ -229,7 +229,7 @@ The mechanical adder has no such chain of gate delays. All logic has to be evalu
 
 ### Following the event chains
 
-Looking at the sheets, it is not easy to follow everything that happens in this design. In Chapter 10, "Observations from the 3D Simulation Application", of the [Z1 Adder Description](docs/adder_description.md) I tried to follow and describe the event chains for different inputs as well as I could.
+Looking at the sheets, it is not easy to follow everything that happens in this design. In Chapter 10, "Observations from the 3D Simulation Application", of the [Z1 Adder Description](4Bit-Adder/Docs/Z1_Adder_Description.docx) I tried to follow and describe the event chains for different inputs as well as I could.
 
 ### Simulating the adder in FreeCAD
 
@@ -269,11 +269,12 @@ Here is a fast version of the assembly. A full version can be found under assets
 
 ### Final Printed Assembly
 
-All parts had been printed out and the adder has been assembled in the order shown above. However, despite making the setup as compact as possible, waxing all parts with paraffin, and adding dry lubricant PTFE powder to the pin pockets, there is still too much friction to make it work properly.<br>
+All parts had been printed out and the adder has been assembled in the order shown above. However, despite making the setup as compact as possible, waxing all parts with paraffin, and adding [dry lubricant PTFE powder](https://www.amazon.com/gp/product/B0HHMK7HTP/ref=ewc_pr_img_1?th=1) to the pin pockets, there is still too much friction to make it work properly.<br>
 For instance the clock pins left and right of AP bend a bit when any A-input bit is set. This prevents the full movement of AP. Similarly input_B_II-IV does not move the full range. Manually pushing the parts to the end or pulling back at the end of the clock phases helps a bit. Still, the outputs are not moving a lot and also needed manual help.<br>
 It looks like a well oiled fully metal setup would work much better. This makes me even more respect Konrad Zuse's work, who built the original huge Z1 at his home, manually cutting and filing all tens of thousands of parts out of sheet metal.<br>
 <p align="center">
-  <img src="docs/assets/adder/adder_print_assy.jpg" alt="Adder assembly" />
+  <img src="docs/assets/adder/adder_print_assy.jpg" alt="Printed Adder Assembly" />
 </p>
 <br>
 
+I think I see my limits, since I'm not a mechanical engineer. Maybe, someone can give me some feedback on how to improve this design.
